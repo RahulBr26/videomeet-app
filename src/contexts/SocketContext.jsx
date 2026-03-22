@@ -7,9 +7,7 @@ import React, { createContext, useContext, useEffect, useRef, useState } from 'r
 import { io } from 'socket.io-client';
 
 const SocketContext = createContext(null);
-
-const SERVER_URL = process.env.REACT_APP_SERVER_URL || 'http://localhost:5000';
-
+const SERVER_URL = 'https://videomeet-zejf.onrender.com';
 export function SocketProvider({ children }) {
   const socketRef = useRef(null);
   const [isConnected, setIsConnected] = useState(false);
